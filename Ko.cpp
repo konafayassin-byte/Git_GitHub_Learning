@@ -27,6 +27,7 @@ public:
 int main()
 {
     int power = 500;
+    
     int * Pointer = & power;
 
     clsPower P1(Pointer);
