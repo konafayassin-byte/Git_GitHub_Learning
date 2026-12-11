@@ -7,7 +7,7 @@ private:
 
 public:
 
-    clsPower(int * Damage)
+    clsPower(auto * Damage)
     {
         _Damage = * Damage;
     }
@@ -27,7 +27,7 @@ public:
 int main()
 {
     int power = 500;
-    int * Pointer = & power;
+    auto * Pointer = & power;
 
     clsPower P1(Pointer);
 
