@@ -2,6 +2,7 @@
 
 class clsPower
 {
+    
 private:
     int _Damage;
 
@@ -27,7 +28,6 @@ public:
 int main()
 {
     int power = 500;
-    
     
     auto * Pointer = & power;
 
