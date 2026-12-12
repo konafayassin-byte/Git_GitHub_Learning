@@ -1,27 +1,26 @@
-#include<cpp.h>
-#include"power.h"
+#include "power.h"
+#include <string>
 
 class clsEnemy : public clsPower
 {
 private:
-    string _Name;
+    std::string _Name;
+
 public:
-    clsEnemy(float Damage , string name) : clsPower(Damage)
+    clsEnemy(float Damage, std::string name) : clsPower(Damage)
     {
         _Name = name;
     }
 
-    void set_Name(string Name)
+    void set_Name(std::string Name)
     {
         _Name = Name;
     }
 
-    string get_Name()
+    std::string get_Name()
     {
         return _Name;
     }
 
-
-    ~clsEnemy();
+    ~clsEnemy() = default;
 };
-

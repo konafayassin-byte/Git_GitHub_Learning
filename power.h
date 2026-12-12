@@ -1,19 +1,18 @@
-#include<cpp.h>
+#pragma once
 
 class clsPower
 {
-  
 private:
     float _Damage;
 
 public:
-
-    clsPower(float Damage)
+    explicit clsPower(float Damage) : _Damage(Damage)
     {
-        _Damage = Damage;
     }
 
-    int get_Damage()
+    virtual ~clsPower() = default;
+
+    float get_Damage() const
     {
         return _Damage;
     }
@@ -22,5 +21,5 @@ public:
     {
         _Damage = Damage;
     }
-
+    
 };
